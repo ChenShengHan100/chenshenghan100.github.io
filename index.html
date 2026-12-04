@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Shenghan Chen (陈晟晗) researches robust medical imaging and long-tailed recognition at Westlake University.">
+  <meta name="description" content="Shenghan Chen (陈晟晗) is an incoming Ph.D. student at Westlake University’s MedAI Lab, working on vascular segmentation pretraining, test-time training, and medical image analysis.">
   <meta name="theme-color" content="#17142e">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Shenghan Chen · Medical AI & Computer Vision">
-  <meta property="og:description" content="Research on medical imaging, rare classes, and robust visual learning.">
+  <meta property="og:description" content="Incoming Ph.D. student at Westlake University’s MedAI Lab. Research on self-supervised pretraining and test-time training for medical imaging.">
   <meta property="og:url" content="https://chenshenghan100.github.io/">
-  <meta property="og:image" content="https://chenshenghan100.github.io/static/profile/portrait.webp">
+  <meta property="og:image" content="https://chenshenghan100.github.io/static/profile/portrait.webp?v=beach">
   <link rel="canonical" href="https://chenshenghan100.github.io/">
   <link rel="icon" href="static/assets/favicon.ico">
   <title>Shenghan Chen · Medical AI &amp; Computer Vision</title>
-  <link rel="stylesheet" href="static/profile/home.css">
-  <script src="static/profile/home.js" defer></script>
+  <link rel="stylesheet" href="static/profile/home.css?v=beach">
+  <script src="static/profile/home.js?v=beach" defer></script>
 </head>
 <body id="page-top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -22,8 +22,8 @@
     <div class="shell nav">
       <a class="home-link" href="#home" aria-label="Shenghan Chen, home"><span class="monogram" aria-hidden="true">SC</span><span>Shenghan Chen</span></a>
       <nav aria-label="Main navigation">
-        <a href="#publications">Papers</a>
         <a href="#research">Research</a>
+        <a href="#publications">Papers</a>
         <a href="#experience">Experience</a>
         <a href="#awards">Honors</a>
       </nav>
@@ -37,10 +37,10 @@
           <p class="kicker"><span aria-hidden="true"></span> MEDICAL AI &amp; COMPUTER VISION</p>
           <h1 id="intro-title">Shenghan <em>Chen</em></h1>
           <p class="name-cn" lang="zh-Hans">陈晟晗</p>
-          <p class="intro-text">I study how vision models learn from <strong>rare classes</strong> and <strong>incomplete medical images.</strong></p>
-          <p class="bio">I work with <a href="https://en.westlake.edu.cn/faculty/yefeng-zheng.html">Prof. Yefeng Zheng</a> at Westlake University’s Medical Artificial Intelligence Laboratory. I graduated in Software Engineering from Shandong University in June 2026.</p>
+          <p class="intro-text">I work on medical image analysis, with a focus on <strong>self-supervised pretraining for 3D vessel segmentation</strong> and <strong>test-time training</strong>.</p>
+          <p class="bio">I’m an incoming Ph.D. student at Westlake University’s Medical Artificial Intelligence Laboratory (MedAI Lab), where I currently work with <a href="https://en.westlake.edu.cn/faculty/yefeng-zheng.html">Prof. Yefeng Zheng</a>.</p>
           <div class="action-row">
-            <a class="button primary" href="#publications">Explore my work</a>
+            <a class="button primary" href="#research">Current research</a>
             <a class="button on-dark" href="static/assets/ShenghanChen.pdf">View CV</a>
             <a class="button on-dark" href="https://github.com/ChenShengHan100">GitHub</a>
           </div>
@@ -50,21 +50,57 @@
           <div class="orbit orbit-two" aria-hidden="true"></div>
           <div class="orbit orbit-three" aria-hidden="true"></div>
           <div class="photo-frame">
-            <img src="static/profile/portrait.webp" alt="Shenghan Chen standing by the waterfront on a sunny day." width="900" height="1224" fetchpriority="high">
+            <img src="static/profile/portrait.webp?v=beach" alt="Shenghan Chen looking out from a sunny beach." width="960" height="1196" fetchpriority="high">
             <span class="photo-index" aria-hidden="true"><i></i><b></b></span>
           </div>
-          <figcaption><a href="#experience">MedAI Lab · Westlake University</a></figcaption>
+          <figcaption class="social-card" id="xiaohongshu">
+            <a class="social-profile" href="https://www.xiaohongshu.com/search_result/?keyword=%E7%88%B1%E5%96%9D%E5%92%96%E5%95%A1%E7%9A%84%E7%A7%91%E7%A0%94%E7%8B%97">
+              <img src="static/profile/xiaohongshu-avatar.webp" alt="" width="320" height="301">
+              <div>
+                <span class="social-platform">Xiaohongshu</span>
+                <strong class="social-name" lang="zh-Hans">爱喝咖啡的科研狗</strong>
+              </div>
+            </a>
+            <button class="copy-nickname" type="button" hidden>Copy name</button>
+            <span class="sr-only" role="status" id="nickname-status"></span>
+          </figcaption>
         </figure>
       </div>
     </section>
 
     <aside class="highlights" aria-label="Highlights">
       <div class="shell highlight-grid">
+        <div><a href="#experience">Westlake University</a><p>Incoming Ph.D. student · MedAI Lab</p></div>
         <div><a href="#ofbd">NeurIPS 2026</a><p>First author · OFBD</p></div>
         <div><a href="#gkp-gsa">CVPR 2026</a><p>Co-first author · GKP–GSA</p></div>
-        <div><a href="#experience">Westlake University</a><p>Medical AI research since March 2026</p></div>
       </div>
     </aside>
+
+    <section class="research-band" id="research" aria-labelledby="research-title">
+      <div class="shell section">
+        <div class="section-head">
+          <p class="eyebrow">CURRENT RESEARCH</p>
+          <h2 id="research-title">Medical image analysis</h2>
+        </div>
+        <div class="research-layout">
+          <article class="research-focus">
+            <p class="topic-label">SELF-SUPERVISED PRETRAINING</p>
+            <h3>3D vascular segmentation</h3>
+            <p>I study how vessel morphology and topology can guide pretraining on unlabeled 3D MRA to help segmentation models preserve vascular structure.</p>
+          </article>
+          <article>
+            <p class="topic-label">DISTRIBUTION SHIFT</p>
+            <h3>Test-Time Training</h3>
+            <p>I investigate how models can update on incoming test images to adapt when imaging conditions differ from those seen during training.</p>
+          </article>
+          <article>
+            <p class="topic-label">MULTIMODAL MRI</p>
+            <h3>Segmentation with missing modalities</h3>
+            <p>I work on brain tumor segmentation when one or more MRI sequences are unavailable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <section class="shell section" id="publications" aria-labelledby="papers-title">
       <div class="section-head">
@@ -116,54 +152,6 @@
       </details>
     </section>
 
-    <section class="research-band" id="research" aria-labelledby="research-title">
-      <div class="shell section">
-        <div class="section-head">
-          <p class="eyebrow">CURRENT RESEARCH</p>
-          <h2 id="research-title">Learning when data are incomplete</h2>
-          <p class="deck">My current work brings ideas from imbalanced visual recognition into medical image segmentation.</p>
-        </div>
-        <div class="research-layout">
-          <div class="topics">
-            <article>
-              <p class="topic-label">MULTIMODAL MRI</p>
-              <h3>Brain tumor segmentation with missing modalities</h3>
-              <p>I study how to delineate tumors when some MRI sequences are unavailable.</p>
-            </article>
-            <article>
-              <p class="topic-label">3D VASCULAR IMAGING</p>
-              <h3>Learning vessel structure from unlabeled scans</h3>
-              <p>I explore morphology- and topology-guided pretraining for segmenting vessels in 3D MRA.</p>
-            </article>
-            <article>
-              <p class="topic-label">ROBUST VISUAL LEARNING</p>
-              <h3>Rare classes, noisy labels, and augmentation</h3>
-              <p>My ongoing work extends loss-landscape analysis to noisy long-tailed data and examines distribution shift from data augmentation.</p>
-            </article>
-          </div>
-          <figure class="research-demo">
-            <div class="demo-header">
-              <h3>Explore the long tail</h3>
-              <p>An illustrative distribution of training examples across 12 classes.</p>
-            </div>
-            <div class="plot" id="tail-chart" role="img" aria-label="Illustrative chart. The most frequent class has 500 examples and the least frequent has 5.">
-              <span style="--bar:100%"></span><span style="--bar:66%"></span><span style="--bar:43%"></span><span style="--bar:28%"></span><span style="--bar:19%"></span><span style="--bar:12%"></span><span style="--bar:8%"></span><span style="--bar:5.4%"></span><span style="--bar:3.6%"></span><span style="--bar:2.4%"></span><span style="--bar:1.6%"></span><span style="--bar:1%"></span>
-            </div>
-            <div class="axis">
-              <span><strong>Head</strong> · 500 examples</span>
-              <span><strong>Tail</strong> · <span id="tail-count">5 examples</span></span>
-            </div>
-            <div class="demo-control" hidden>
-              <div><label for="imbalance">Head-to-tail ratio</label><output id="imbalance-value" for="imbalance" aria-live="polite">100:1</output></div>
-              <input type="range" id="imbalance" name="imbalance" min="1" max="100" value="100">
-              <span class="range-labels"><span>Balanced</span><span>Long-tailed</span></span>
-            </div>
-            <figcaption>As the ratio grows, rare classes have fewer examples to learn from.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
     <section class="shell section experience" id="experience" aria-labelledby="experience-title">
       <div class="section-head">
         <p class="eyebrow">EXPERIENCE</p>
@@ -172,7 +160,7 @@
       <ol class="timeline">
         <li>
           <p class="dates">Mar 2026 – Present</p>
-          <div><h3>Westlake University</h3><p class="role">Research Assistant · Medical Artificial Intelligence Laboratory</p><p>Supervised by Prof. Yefeng Zheng. I work on robust segmentation under missing modalities, scarce annotations, and domain shift.</p></div>
+          <div><h3>Westlake University</h3><p class="role">Research Assistant · Medical Artificial Intelligence Laboratory</p><p>I currently work with Prof. Yefeng Zheng and will join MedAI Lab as a Ph.D. student.</p></div>
         </li>
         <li>
           <p class="dates">Mar 2025 – Present</p>
@@ -204,13 +192,13 @@
       <div>
         <p class="eyebrow">CONTACT</p>
         <h2>Get in touch</h2>
-        <p>I’m applying to Ph.D. programs in Medical AI and Computer Vision.</p>
       </div>
       <div class="contact-links">
         <a href="mailto:catofdecember100@gmail.com">Email</a>
         <a href="static/assets/ShenghanChen.pdf">CV</a>
         <a href="https://github.com/ChenShengHan100">GitHub</a>
         <a href="https://blog.csdn.net/m0_67656158">CSDN</a>
+        <a href="#xiaohongshu">Xiaohongshu</a>
       </div>
     </div>
     <div class="shell contact-bottom"><span>© 2026 Shenghan Chen</span><a href="#page-top">Back to top</a></div>

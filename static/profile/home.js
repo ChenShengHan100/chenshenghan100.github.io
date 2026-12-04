@@ -1,26 +1,20 @@
-const controls = document.querySelector(".demo-control");
-const imbalance = document.querySelector("#imbalance");
-const ratioLabel = document.querySelector("#imbalance-value");
-const chart = document.querySelector("#tail-chart");
-const tailLabel = document.querySelector("#tail-count");
-const bars = chart.querySelectorAll("span");
-const headCount = 500;
+const copyNickname = document.querySelector(".copy-nickname");
+const nickname = document.querySelector(".social-name");
+const nicknameStatus = document.querySelector("#nickname-status");
 
-function updateDistribution() {
-  const ratio = Number(imbalance.value);
-  const tailCount = Math.round(headCount / ratio);
-  for (const [index, bar] of bars.entries()) {
-    const position = index / (bars.length - 1);
-    const percentage = 100 * ratio ** -position;
-    bar.style.setProperty("--bar", percentage + "%");
+copyNickname.hidden = false;
+copyNickname.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(nickname.textContent.trim());
+    copyNickname.textContent = "Copied";
+    nicknameStatus.textContent = "Xiaohongshu nickname copied.";
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(nickname);
+    selection.removeAllRanges();
+    selection.addRange(range);
+    copyNickname.textContent = "Selected";
+    nicknameStatus.textContent = "Nickname selected. Use your device’s copy command.";
   }
-  ratioLabel.value = ratio + ":1";
-  const tailExamples = tailCount + (tailCount === 1 ? " example" : " examples");
-  tailLabel.textContent = tailExamples;
-  imbalance.setAttribute("aria-valuetext", ratio + " to 1");
-  chart.setAttribute("aria-label", "Illustrative class distribution. The most frequent class has 500 examples and the least frequent has " + tailExamples + ".");
-}
-
-controls.hidden = false;
-imbalance.addEventListener("input", updateDistribution);
-updateDistribution();
+});
