@@ -1,338 +1,219 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Shenghan Chen Academic Webpage" />
-    <meta name="author" content="Shenghan Chen" />
-    
-    <title>Shenghan Chen</title>
-
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet" />
-
-    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-
-    <script type="text/javascript" src="static/js/bootstrap.bundle.min.js"></script>
-
-    <script>
-        MathJax = {
-            tex: {
-                inlineMath: [['$', '$'], ['\\(', '\\)']],
-                displayMath: [['$$', '$$'], ['\\[', '\\]']],
-                processEscapes: false,
-                processEnvironments: true,
-                tags: 'all'
-            }
-        };
-    </script>
-    <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-    <style>
-        .custom-container {
-            max-width: 780px; 
-            margin: 80px auto 0;
-            padding: 40px 30px; 
-            color: #333;
-            font-size: 14px; 
-        }
-        
-        .bio-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 45px;
-        }
-        .bio-text {
-            flex: 1;
-            padding-right: 40px;
-        }
-        .bio-text h1 {
-            font-family: 'Newsreader', serif;
-            font-size: 28px; 
-            margin-bottom: 10px;
-            font-weight: 600;
-        }
-        .bio-text p {
-            font-family: 'Mulish', sans-serif;
-            font-size: 13.5px; 
-            line-height: 1.5;
-            margin-bottom: 10px;
-        }
-        .bio-links {
-            margin-top: 12px;
-        }
-        .bio-links a {
-            margin-right: 15px;
-            font-weight: 600;
-            font-size: 13.5px; 
-            color: #1a73e8;
-            text-decoration: none;
-        }
-        .bio-links a:hover {
-            text-decoration: underline;
-        }
-        .profile-img-custom {
-            width: 160px; 
-            height: 160px;
-            border-radius: 50%;
-            object-fit: cover;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-        }
-
-        .section-title-custom {
-            font-family: 'Newsreader', serif;
-            font-size: 20px; 
-            border-bottom: 1px solid #eaeaea; 
-            padding-bottom: 6px;
-            margin-bottom: 20px;
-            font-weight: 600;
-        }
-
-        .paper-item {
-            display: flex;
-            margin-bottom: 30px;
-            align-items: flex-start;
-        }
-        .paper-img {
-            width: 160px; 
-            height: 90px;
-            object-fit: cover;
-            margin-right: 20px;
-            border: 1px solid #eaeaea;
-            border-radius: 4px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-            flex-shrink: 0;
-        }
-        .paper-info {
-            flex: 1;
-            font-family: 'Mulish', sans-serif;
-        }
-        .paper-title {
-            font-size: 14.5px; 
-            font-weight: 700;
-            color: #111;
-            margin: 0 0 3px 0;
-        }
-        .paper-authors {
-            margin: 0 0 3px 0;
-            font-size: 13.5px; 
-        }
-        .paper-venue {
-            font-style: italic;
-            margin: 0 0 5px 0;
-            color: #555;
-            font-size: 13px; 
-        }
-        .paper-links {
-            margin: 4px 0 6px 0;
-        }
-        .paper-links a {
-            margin-right: 10px;
-            font-size: 13px; 
-            color: #1a73e8;
-            text-decoration: none;
-            font-weight: 600;
-        }
-        .paper-links a:hover {
-            text-decoration: underline;
-        }
-        .paper-desc {
-            font-size: 13px; 
-            color: #444;
-            margin: 0;
-            text-align: justify;
-            line-height: 1.45;
-        }
-
-        .award-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 12px;
-            font-family: 'Mulish', sans-serif;
-            border-bottom: 1px dashed #eaeaea;
-            padding-bottom: 6px;
-        }
-        .award-info {
-            flex: 1;
-        }
-        .award-title {
-            font-weight: 600;
-            font-size: 14.5px; 
-            color: #111;
-            margin: 0 0 3px 0;
-        }
-        .award-desc {
-            font-size: 13px; 
-            color: #555;
-            margin: 0;
-        }
-        .award-date {
-            font-size: 13.5px; 
-            color: #666;
-            margin-left: 15px;
-            flex-shrink: 0;
-            font-style: italic;
-        }
-
-        @media (max-width: 768px) {
-            .bio-header {
-                flex-direction: column-reverse;
-                text-align: center;
-            }
-            .bio-text {
-                padding-right: 0;
-                margin-top: 25px;
-            }
-            .paper-item {
-                flex-direction: column;
-            }
-            .paper-img {
-                margin-bottom: 12px;
-                width: 100%;
-                height: auto;
-            }
-            .award-item {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-            .award-date {
-                margin-left: 0;
-                margin-top: 4px;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shenghan Chen (陈晟晗) researches robust medical imaging and long-tailed recognition at Westlake University.">
+  <meta name="theme-color" content="#17142e">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Shenghan Chen · Medical AI & Computer Vision">
+  <meta property="og:description" content="Research on medical imaging, rare classes, and robust visual learning.">
+  <meta property="og:url" content="https://chenshenghan100.github.io/">
+  <meta property="og:image" content="https://chenshenghan100.github.io/static/profile/portrait.webp">
+  <link rel="canonical" href="https://chenshenghan100.github.io/">
+  <link rel="icon" href="static/assets/favicon.ico">
+  <title>Shenghan Chen · Medical AI &amp; Computer Vision</title>
+  <link rel="stylesheet" href="static/profile/home.css">
+  <script src="static/profile/home.js" defer></script>
 </head>
-
-<body id="page-top" style="background-color: #ffffff;"> 
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav" style="background-color: #ffffff;">
-        <div class="container px-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top" style="font-size: 16px;">Shenghan Chen</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                MENU
-                <i class="bi-list"></i>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#home" style="font-size: 13px;">HOME</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#publications" style="font-size: 13px;">PUBLICATIONS</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#awards" style="font-size: 13px;">AWARDS</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <div class="custom-container" id="home">
-        
-        <div class="bio-header">
-            <div class="bio-text">
-                <h1>Shenghan Chen | 陈晟晗</h1>
-                <p>I am an undergraduate student majoring in Software Engineering at Shandong University. I am currently working as an Undergraduate Research Assistant at the SDU Time Lab, supervised by Prof. Xiankai Lu and Prof. Yilong Yin. Previously, I also collaborated with Prof. Yawei Li from ETH Zürich.</p>
-                <p>My research interests primarily lie in Computer Vision, Multi-modal Learning, Vision-Language-Action (VLA) models, and Efficient AI.</p>
-                <div class="bio-links">
-                    <a href="mailto:939239367@qq.com">Email</a> / 
-                    <a href="static/assets/ShenghanChen.pdf">CV</a> / 
-                    <a href="https://blog.csdn.net/m0_67656158?spm=1000.2115.3001.5343">CSDN</a> / 
-                    <a href="https://github.com/ChenShengHan100?tab=repositories">Github</a>
-                </div>
-            </div>
-            <img src="static/assets/img/photo.png" onerror="this.src='https://via.placeholder.com/220'" alt="Shenghan Chen Profile Photo" class="profile-img-custom">
-        </div>
-
-        <div id="publications" style="padding-top: 60px;"> 
-            <h2 class="section-title-custom"><i class="bi bi-file-text-fill" style="font-size: 0.9em; margin-right: 5px;"></i> Publications</h2>
-            <p style="font-size: 13px; color: #666; margin-bottom: 20px; font-family: 'Mulish', sans-serif;">
-                * indicates equal contribution.
-            </p>
-
-            <div class="paper-item">
-                <img src="static/assets/img/Refarming.png" alt="Reframing Long-tailed learning" class="paper-img">
-                <div class="paper-info">
-                    <h3 class="paper-title">Reframing Long-tailed learning via Loss Landscape Geometry</h3>
-                    <p class="paper-authors"><strong>Shenghan Chen*</strong>, Yiming Liu*, Yanzhen Wang, Yujia Wang, Xiankai Lu</p>
-                    <p class="paper-venue">Accepted by CVPR, 2026</p>
-                    <div class="paper-links">
-                        <a href="#">[arXiv]</a> 
-                        <a href="https://github.com/ChenShengHan100/gkp-gsa">[Code]</a> 
-                        <a href="https://gkp-gsa.github.io/#">[Project Page]</a> 
-                    </div>
-                    <p class="paper-desc">We investigate the head-tail seesaw dilemma from the loss landscape view. By transferring long-tailed learning into a continual learning task, this paper uses continuous learning and sharpness perception to improve model attention to tail classes without relying on external synthetic data.</p>
-                </div>
-            </div>
-
-            <div class="paper-item">
-                <img src="static/assets/img/Towards Data Augmenting.png" alt="Towards Refined Data Augmentation" class="paper-img">
-                <div class="paper-info">
-                    <h3 class="paper-title">Towards Refined Data Augmentation for Long-tailed Recognition</h3>
-                    <p class="paper-authors"><strong>Shenghan Chen</strong>, Yiming Liu, Yanzhen Wang, Yujia Wang, Xiankai Lu, Yawei Li</p>
-                    <p class="paper-venue">Submitted to Machine Intelligence Research</p>
-                    <div class="paper-links">
-                        <a href="#">[arXiv]</a> 
-                        <a href="#">[Code]</a> 
-                        <a href="#">[Project Page]</a> 
-                    </div>
-                    <p class="paper-desc">We rethink data augmentation in Long-Tailed recognition, focusing on data distribution shift. Based on large models, we propose automated data augmentation to solve the bias problem caused by data imbalance and the mismatch between synthetic and raw data distributions.</p>
-                </div>
-            </div>
-        </div>
-
-        <div id="awards" style="padding-top: 60px;">
-            <h2 class="section-title-custom"><i class="bi bi-award-fill" style="font-size: 0.9em; margin-right: 5px;"></i> Awards & Honors</h2>
-
-            <div class="award-item">
-                <div class="award-info">
-                    <h3 class="award-title">Xiaomi Scholarship</h3>
-                    <p class="award-desc">Shandong University</p>
-                </div>
-                <div class="award-date">2022</div>
-            </div>
-            
-            <div class="award-item">
-                <div class="award-info">
-                    <h3 class="award-title">National Scholarship</h3>
-                    <p class="award-desc">Ministry of Education</p>
-                </div>
-                <div class="award-date">2023</div>
-            </div>
-
-            <div class="award-item">
-                <div class="award-info">
-                    <h3 class="award-title">Outstanding Graduate of Shandong University</h3>
-                    <p class="award-desc">Shandong University</p>
-                </div>
-                <div class="award-date">2026</div>
-            </div>
-            
-        </div>
-
+<body id="page-top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="shell nav">
+      <a class="home-link" href="#home" aria-label="Shenghan Chen, home"><span class="monogram" aria-hidden="true">SC</span><span>Shenghan Chen</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#publications">Papers</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#awards">Honors</a>
+      </nav>
+      <a class="top-contact" href="mailto:catofdecember100@gmail.com">Contact</a>
     </div>
-
-    <footer class="bg-bottom text-center py-5" style="border-top: 1px solid #eaeaea; background-color: #f8f9fa; margin-top: 40px;">
-        <div class="container px-5">
-            <div class="text-muted small" style="font-size: 13px;">
-                <div class="mb-2">© 2026 Shenghan Chen. All Rights Reserved.</div>
-                <a href="#" style="color: #6c757d; text-decoration: none;">Github</a>
-                <span class="mx-1">&middot;</span>
-                <a href="#" style="color: #6c757d; text-decoration: none;">License</a>
-            </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="intro-title">
+      <div class="shell hero-layout">
+        <div class="intro">
+          <p class="kicker"><span aria-hidden="true"></span> MEDICAL AI &amp; COMPUTER VISION</p>
+          <h1 id="intro-title">Shenghan <em>Chen</em></h1>
+          <p class="name-cn" lang="zh-Hans">陈晟晗</p>
+          <p class="intro-text">I study how vision models learn from <strong>rare classes</strong> and <strong>incomplete medical images.</strong></p>
+          <p class="bio">I work with <a href="https://en.westlake.edu.cn/faculty/yefeng-zheng.html">Prof. Yefeng Zheng</a> at Westlake University’s Medical Artificial Intelligence Laboratory. I graduated in Software Engineering from Shandong University in June 2026.</p>
+          <div class="action-row">
+            <a class="button primary" href="#publications">Explore my work</a>
+            <a class="button on-dark" href="static/assets/ShenghanChen.pdf">View CV</a>
+            <a class="button on-dark" href="https://github.com/ChenShengHan100">GitHub</a>
+          </div>
         </div>
-    </footer>
+        <figure class="hero-photo">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="orbit orbit-three" aria-hidden="true"></div>
+          <div class="photo-frame">
+            <img src="static/profile/portrait.webp" alt="Shenghan Chen standing by the waterfront on a sunny day." width="900" height="1224" fetchpriority="high">
+            <span class="photo-index" aria-hidden="true"><i></i><b></b></span>
+          </div>
+          <figcaption><a href="#experience">MedAI Lab · Westlake University</a></figcaption>
+        </figure>
+      </div>
+    </section>
 
+    <aside class="highlights" aria-label="Highlights">
+      <div class="shell highlight-grid">
+        <div><a href="#ofbd">NeurIPS 2026</a><p>First author · OFBD</p></div>
+        <div><a href="#gkp-gsa">CVPR 2026</a><p>Co-first author · GKP–GSA</p></div>
+        <div><a href="#experience">Westlake University</a><p>Medical AI research since March 2026</p></div>
+      </div>
+    </aside>
+
+    <section class="shell section" id="publications" aria-labelledby="papers-title">
+      <div class="section-head">
+        <p class="eyebrow">PUBLICATIONS</p>
+        <h2 id="papers-title">Selected papers</h2>
+      </div>
+      <div class="paper-grid">
+        <article class="paper" id="ofbd">
+          <a href="https://ofbd-neurips2026-longtail-learning.github.io/" class="paper-media warm" aria-label="Open the OFBD project page">
+            <img src="static/profile/ofbd-attention.webp" alt="Attention maps from OFBD showing a bird and responses on its perch." width="1000" height="479" loading="lazy">
+          </a>
+          <div class="paper-content">
+            <div class="paper-meta"><span class="venue warm-tag">NeurIPS 2026</span><span>First author</span></div>
+            <h3><a href="https://ofbd-neurips2026-longtail-learning.github.io/">OFBD: Object-Focused Background Debiasing for Long-Tailed Learning</a></h3>
+            <p class="byline"><strong>Shenghan Chen</strong>, Yiming Liu, Zhipeng Deng, Haolin Wang, Jiale Zhou, Zhijian Wu, Xiankai Lu, Yafei Ou, Yefeng Zheng</p>
+            <p>Preserves object regions during augmentation and reduces the influence of background features, so rare-class recognition relies less on recurring scenes.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2609.37331">arXiv</a>
+              <a href="https://ofbd-neurips2026-longtail-learning.github.io/">Project page</a>
+              <a href="https://github.com/ChenShengHan100/OFBD">Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="paper" id="gkp-gsa">
+          <a href="https://gkp-gsa.github.io/" class="paper-media cool" aria-label="Open the GKP–GSA project page">
+            <img src="static/profile/gkp-gsa.webp" alt="A research diagram showing grouped sharpness awareness and grouped knowledge preservation." width="972" height="454" loading="lazy">
+          </a>
+          <div class="paper-content">
+            <div class="paper-meta"><span class="venue cool-tag">CVPR 2026</span><span>Co-first author</span></div>
+            <h3><a href="https://gkp-gsa.github.io/">Reframing Long-Tailed Learning via Loss Landscape Geometry</a></h3>
+            <p class="byline"><strong>Shenghan Chen*</strong>, Yiming Liu*, Yanzhen Wang, Yujia Wang, Xiankai Lu</p>
+            <p>Explains tail-class forgetting through loss geometry and combines grouped knowledge preservation with grouped sharpness awareness to seek flatter solutions.</p>
+            <div class="paper-links">
+              <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Reframing_Long-Tailed_Learning_via_Loss_Landscape_Geometry_CVPR_2026_paper.html">Paper</a>
+              <a href="https://gkp-gsa.github.io/">Project page</a>
+              <a href="https://github.com/ChenShengHan100/gkp-gsa">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="footnote">* Equal contribution.</p>
+
+      <details class="manuscripts">
+        <summary>Manuscripts under review</summary>
+        <ul>
+          <li><strong>CLLT: Reframing Long-Tailed Classification via Loss Landscape Geometry.</strong> Extends the CVPR study to learning with noisy labels.</li>
+          <li><strong>Towards Refined Data Augmentation for Long-Tailed Recognition.</strong> Examines how augmentation can reduce the gap between synthetic and real training samples.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="research-band" id="research" aria-labelledby="research-title">
+      <div class="shell section">
+        <div class="section-head">
+          <p class="eyebrow">CURRENT RESEARCH</p>
+          <h2 id="research-title">Learning when data are incomplete</h2>
+          <p class="deck">My current work brings ideas from imbalanced visual recognition into medical image segmentation.</p>
+        </div>
+        <div class="research-layout">
+          <div class="topics">
+            <article>
+              <p class="topic-label">MULTIMODAL MRI</p>
+              <h3>Brain tumor segmentation with missing modalities</h3>
+              <p>I study how to delineate tumors when some MRI sequences are unavailable.</p>
+            </article>
+            <article>
+              <p class="topic-label">3D VASCULAR IMAGING</p>
+              <h3>Learning vessel structure from unlabeled scans</h3>
+              <p>I explore morphology- and topology-guided pretraining for segmenting vessels in 3D MRA.</p>
+            </article>
+            <article>
+              <p class="topic-label">ROBUST VISUAL LEARNING</p>
+              <h3>Rare classes, noisy labels, and augmentation</h3>
+              <p>My ongoing work extends loss-landscape analysis to noisy long-tailed data and examines distribution shift from data augmentation.</p>
+            </article>
+          </div>
+          <figure class="research-demo">
+            <div class="demo-header">
+              <h3>Explore the long tail</h3>
+              <p>An illustrative distribution of training examples across 12 classes.</p>
+            </div>
+            <div class="plot" id="tail-chart" role="img" aria-label="Illustrative chart. The most frequent class has 500 examples and the least frequent has 5.">
+              <span style="--bar:100%"></span><span style="--bar:66%"></span><span style="--bar:43%"></span><span style="--bar:28%"></span><span style="--bar:19%"></span><span style="--bar:12%"></span><span style="--bar:8%"></span><span style="--bar:5.4%"></span><span style="--bar:3.6%"></span><span style="--bar:2.4%"></span><span style="--bar:1.6%"></span><span style="--bar:1%"></span>
+            </div>
+            <div class="axis">
+              <span><strong>Head</strong> · 500 examples</span>
+              <span><strong>Tail</strong> · <span id="tail-count">5 examples</span></span>
+            </div>
+            <div class="demo-control" hidden>
+              <div><label for="imbalance">Head-to-tail ratio</label><output id="imbalance-value" for="imbalance" aria-live="polite">100:1</output></div>
+              <input type="range" id="imbalance" name="imbalance" min="1" max="100" value="100">
+              <span class="range-labels"><span>Balanced</span><span>Long-tailed</span></span>
+            </div>
+            <figcaption>As the ratio grows, rare classes have fewer examples to learn from.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-head">
+        <p class="eyebrow">EXPERIENCE</p>
+        <h2 id="experience-title">Labs &amp; education</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <p class="dates">Mar 2026 – Present</p>
+          <div><h3>Westlake University</h3><p class="role">Research Assistant · Medical Artificial Intelligence Laboratory</p><p>Supervised by Prof. Yefeng Zheng. I work on robust segmentation under missing modalities, scarce annotations, and domain shift.</p></div>
+        </li>
+        <li>
+          <p class="dates">Mar 2025 – Present</p>
+          <div><h3>Shandong University</h3><p class="role">Research Assistant · SDU TIME Lab</p><p>Supervised by Prof. Xiankai Lu and Prof. Yilong Yin. My work covers loss landscape geometry and long-tailed recognition, including augmentation research with Prof. Yawei Li.</p></div>
+        </li>
+        <li>
+          <p class="dates">Sep 2022 – Jun 2026</p>
+          <div><h3>Shandong University</h3><p class="role">Undergraduate degree · Software Engineering</p><p>GPA 90.01/100 · Ranked 21 of 339 (top 6%).</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="honors-band" id="awards" aria-labelledby="honors-title">
+      <div class="shell section">
+        <div class="section-head">
+          <p class="eyebrow">HONORS</p>
+          <h2 id="honors-title">Awards &amp; scholarships</h2>
+        </div>
+        <div class="honor-grid">
+          <article><p>2026</p><h3>Outstanding Graduate</h3><span>Shandong University</span></article>
+          <article><p>2023</p><h3>National Scholarship</h3><span>Ministry of Education, China</span></article>
+          <article><p>2021–2022</p><h3>Xiaomi Scholarship</h3><span>Shandong University</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="contact">
+    <div class="shell contact-wrap">
+      <div>
+        <p class="eyebrow">CONTACT</p>
+        <h2>Get in touch</h2>
+        <p>I’m applying to Ph.D. programs in Medical AI and Computer Vision.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:catofdecember100@gmail.com">Email</a>
+        <a href="static/assets/ShenghanChen.pdf">CV</a>
+        <a href="https://github.com/ChenShengHan100">GitHub</a>
+        <a href="https://blog.csdn.net/m0_67656158">CSDN</a>
+      </div>
+    </div>
+    <div class="shell contact-bottom"><span>© 2026 Shenghan Chen</span><a href="#page-top">Back to top</a></div>
+  </footer>
 </body>
 </html>
